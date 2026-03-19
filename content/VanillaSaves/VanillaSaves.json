@@ -1,0 +1,11 @@
+{
+    "id": "VanillaSaves",
+    "name": "VanillaSaves",
+    "author": "Waze3174",
+    "description": "Forces vanilla save folder regardless of mods",
+    "version": "v0.1.1",
+    "has_pck": false,
+    "has_dll": true,
+    "dependencies": [],
+    "affects_gameplay": false
+}
